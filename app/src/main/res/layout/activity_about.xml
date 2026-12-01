@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cream"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- CURRENTLY Full-Width Header -->
+        <LinearLayout
+            android:id="@+id/appHeader"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp"
+            android:paddingTop="24dp"
+            android:paddingBottom="18dp"
+            android:elevation="4dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="CURRENTLY ⚡"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="#174F4A"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="About your electricity bill application"
+                android:textSize="14sp"
+                android:textColor="#788582"
+                android:layout_marginTop="6dp"/>
+
+        </LinearLayout>
+
+        <!-- Profile Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="24dp"
+            android:background="@drawable/bill_card_background"
+            android:elevation="4dp"
+            android:layout_marginStart="24dp"
+            android:layout_marginEnd="24dp"
+            android:layout_marginTop="20dp">
+
+            <!-- Student Photo -->
+            <ImageView
+                android:id="@+id/imgStudent"
+                android:layout_width="140dp"
+                android:layout_height="140dp"
+                android:src="@drawable/aqil_photo"
+                android:scaleType="centerCrop"
+                android:contentDescription="Student photo"/>
+
+            <!-- Student Name -->
+            <TextView
+                android:id="@+id/tvStudentName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Name: Muhammad Aqil Imran Bin Razali"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/dark_teal"
+                android:gravity="center"
+                android:layout_marginTop="18dp"/>
+
+            <!-- Student ID -->
+            <TextView
+                android:id="@+id/tvStudentID"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Student ID: 2024201284"
+                android:textSize="14sp"
+                android:textColor="@color/text_gray"
+                android:layout_marginTop="8dp"/>
+
+            <!-- Course Code and Name -->
+            <TextView
+                android:id="@+id/tvCourse"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Course Code: ICT602 (Mobile Technology and Development)"
+                android:textSize="14sp"
+                android:textColor="@color/text_dark"
+                android:gravity="center"
+                android:layout_marginTop="6dp"/>
+
+            <!-- University -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Universiti Teknologi MARA (UiTM)"
+                android:textSize="14sp"
+                android:textColor="@color/text_gray"
+                android:layout_marginTop="4dp"/>
+
+        </LinearLayout>
+
+        <!-- GitHub Repository Card -->
+        <LinearLayout
+            android:id="@+id/githubCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="20dp"
+            android:background="@drawable/bill_card_background"
+            android:elevation="3dp"
+            android:layout_marginStart="24dp"
+            android:layout_marginEnd="24dp"
+            android:layout_marginTop="20dp"
+            android:clickable="true"
+            android:focusable="true">
+
+            <!-- GitHub Icon -->
+            <ImageView
+                android:id="@+id/imgGithub"
+                android:layout_width="45dp"
+                android:layout_height="45dp"
+                android:src="@drawable/github_logo"
+                android:contentDescription="GitHub icon"
+                android:scaleType="fitCenter"/>
+
+            <!-- Text Section -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Visit CURRENTLY on GitHub"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/dark_teal"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Explore the source code and project"
+                    android:textSize="13sp"
+                    android:textColor="@color/text_gray"
+                    android:layout_marginTop="4dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Tap here to visit GitHub →"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/teal"
+                    android:layout_marginTop="8dp"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Detailed App Instructions -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="@drawable/bill_card_background"
+            android:elevation="3dp"
+            android:layout_marginStart="24dp"
+            android:layout_marginEnd="24dp"
+            android:layout_marginTop="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="How to Use CURRENTLY"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/dark_teal"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. Select the billing month you want to calculate.&#10;&#10;2. Enter your monthly electricity usage in kWh (between 1 and 1,000).&#10;&#10;3. Adjust the rebate slider to choose a percentage from 0% to 5%.&#10;&#10;4. Tap CALCULATE BILL to view your total charges and final cost after rebate.&#10;&#10;5. Your calculation will be saved automatically for future reference.&#10;&#10;6. Tap VIEW BILL HISTORY to browse your saved bills by month and final cost.&#10;&#10;7. Select a bill to view its usage, charges, rebate and final cost.&#10;&#10;8. Tap MANAGE BILL to edit or delete a saved calculation."
+                android:textSize="14sp"
+                android:textColor="@color/text_dark"
+                android:lineSpacingExtra="5dp"
+                android:layout_marginTop="16dp"/>
+
+            <!-- Note Section -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="NOTE"
+                android:textColor="@color/dark_teal"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:layout_marginTop="24dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Electricity charges are calculated progressively based on the usage tariff rates. The rebate is applied to the total charges to determine the final cost. All bill records are stored locally on your device."
+                android:textSize="13sp"
+                android:textColor="@color/text_gray"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginTop="8dp"/>
+
+        </LinearLayout>
+
+        <!-- Copyright -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="© 2026 CURRENTLY. All rights reserved."
+            android:textSize="12sp"
+            android:textColor="@color/text_gray"
+            android:gravity="center"
+            android:layout_marginStart="24dp"
+            android:layout_marginEnd="24dp"
+            android:layout_marginTop="28dp"
+            android:layout_marginBottom="12dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

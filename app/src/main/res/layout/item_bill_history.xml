@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:padding="18dp"
+    android:background="@drawable/bill_card_background"
+    android:elevation="5dp">
+
+    <!-- Left side: Month and tap instruction -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <!-- Billing Month -->
+        <TextView
+            android:id="@+id/tvHistoryMonth"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="January"
+            android:textColor="@color/dark_teal"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <!-- Tap Instruction -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tap to view bill details →"
+            android:textColor="@color/text_gray"
+            android:textSize="12sp"
+            android:layout_marginTop="5dp" />
+
+    </LinearLayout>
+
+    <!-- Right side: Final cost -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="end|center_vertical">
+
+        <!-- Final cost label -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Final cost"
+            android:textColor="@color/text_gray"
+            android:textSize="12sp" />
+
+        <!-- Final cost amount -->
+        <TextView
+            android:id="@+id/tvHistoryCost"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="RM 97.66"
+            android:textColor="@color/dark_teal"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="2dp" />
+
+    </LinearLayout>
+
+</LinearLayout>

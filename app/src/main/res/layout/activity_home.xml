@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:fillViewport="true"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#FFFFFF">
+
+        <!-- GREEN HERO SECTION -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/home_green_gradient"
+            android:paddingStart="22dp"
+            android:paddingEnd="22dp"
+            android:paddingTop="38dp"
+            android:paddingBottom="36dp">
+
+            <!-- Badge -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⚡  ELECTRICITY BILL CALCULATOR"
+                android:textColor="#F6D878"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:background="@drawable/home_badge_background"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:paddingTop="9dp"
+                android:paddingBottom="9dp"/>
+
+            <!-- Icon Circle -->
+            <FrameLayout
+                android:layout_width="116dp"
+                android:layout_height="116dp"
+                android:background="@drawable/home_icon_circle"
+                android:layout_marginTop="28dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:text="⚡"
+                    android:textSize="48sp"
+                    android:gravity="center"/>
+            </FrameLayout>
+
+            <!-- Main Heading -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="CURRENTLY"
+                android:textColor="#FFFFFF"
+                android:textSize="25sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginTop="28dp"/>
+
+            <!-- Description -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Calculate your electricity charges and rebates instantly — no surprises at the counter."
+                android:textColor="#E5F2EE"
+                android:textSize="13sp"
+                android:gravity="center"
+                android:lineSpacingExtra="3dp"
+                android:layout_marginTop="10dp"/>
+
+            <!-- Feature Cards -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="28dp">
+
+                <!-- Card 1 -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="104dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/home_feature_card"
+                    android:padding="8dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="⚡"
+                        android:textSize="20sp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="1–1000"
+                        android:textColor="#FFFFFF"
+                        android:textStyle="bold"
+                        android:textSize="15sp"
+                        android:layout_marginTop="5dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="kWh Input"
+                        android:textColor="#DCEFE9"
+                        android:textSize="11sp"
+                        android:layout_marginTop="3dp"/>
+                </LinearLayout>
+
+                <!-- Card 2 -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="104dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/home_feature_card"
+                    android:padding="8dp"
+                    android:layout_marginStart="8dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="✦"
+                        android:textSize="20sp"
+                        android:textColor="#F6D878"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0–5%"
+                        android:textColor="#F6D878"
+                        android:textStyle="bold"
+                        android:textSize="15sp"
+                        android:layout_marginTop="5dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Rebate"
+                        android:textColor="#DCEFE9"
+                        android:textSize="11sp"
+                        android:layout_marginTop="3dp"/>
+                </LinearLayout>
+
+                <!-- Card 3 -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="104dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:background="@drawable/home_feature_card"
+                    android:padding="8dp"
+                    android:layout_marginStart="8dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="✓"
+                        android:textSize="20sp"
+                        android:textColor="#BCE5CD"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Saved"
+                        android:textColor="#FFFFFF"
+                        android:textStyle="bold"
+                        android:textSize="15sp"
+                        android:layout_marginTop="5dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Bill History"
+                        android:textColor="#DCEFE9"
+                        android:textSize="11sp"
+                        android:layout_marginTop="3dp"/>
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Feature Summary -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="✦  Progressive Tariff    •    ✓  Local Storage    •    ⚡  Easy to Use"
+                android:textColor="#E0EEE9"
+                android:textSize="10sp"
+                android:gravity="center"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="20dp"/>
+
+        </LinearLayout>
+
+        <!-- WHITE BOTTOM SECTION -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/home_bottom_background"
+            android:layout_marginTop="-30dp"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp"
+            android:paddingTop="48dp"
+            android:paddingBottom="32dp">
+
+            <!-- Bottom Heading -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Ready to Estimate Your Bill?"
+                android:textColor="#243632"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:gravity="center"/>
+
+            <!-- Bottom Description -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Enter your usage, select your rebate and get an instant breakdown."
+                android:textColor="#788582"
+                android:textSize="12sp"
+                android:gravity="center"
+                android:lineSpacingExtra="3dp"
+                android:layout_marginTop="10dp"/>
+
+            <!-- Calculate Button -->
+            <Button
+                android:id="@+id/btnHomeCalculate"
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+                android:text="CALCULATE BILL   →"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:backgroundTint="#287C75"
+                android:layout_marginTop="28dp"/>
+
+            <!-- About Button -->
+            <Button
+                android:id="@+id/btnHomeAbout"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="ⓘ  ABOUT THIS APP"
+                android:textColor="#287C75"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:backgroundTint="#FFFFFF"
+                android:layout_marginTop="14dp"/>
+
+            <!-- Version Footer -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ICT602 Mobile Technology  •  v1.0"
+                android:textColor="#A0AAA6"
+                android:textSize="10sp"
+                android:gravity="center"
+                android:layout_marginTop="22dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

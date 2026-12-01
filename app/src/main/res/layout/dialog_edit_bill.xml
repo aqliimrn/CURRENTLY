@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#FFFFFF">
+
+    <!-- Header -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Edit your bill"
+        android:textColor="#174F4A"
+        android:textSize="23sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Make changes to your monthly electricity details."
+        android:textColor="#788582"
+        android:textSize="13sp"
+        android:layout_marginTop="5dp"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Month Section -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="BILLING MONTH"
+        android:textColor="#58665F"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+
+    <!-- Clickable-looking Month Dropdown -->
+    <Spinner
+        android:id="@+id/spinnerEditMonth"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:background="@drawable/bg_month_dropdown"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:spinnerMode="dropdown"
+        android:layout_marginTop="8dp" />
+
+    <!-- Usage Section -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ELECTRICITY USAGE"
+        android:textColor="#58665F"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:layout_marginTop="20dp" />
+
+    <EditText
+        android:id="@+id/etEditUnits"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:hint="Enter usage in kWh"
+        android:inputType="number"
+        android:maxLength="4"
+        android:singleLine="true"
+        android:textSize="16sp"
+        android:textColor="#243632"
+        android:textColorHint="#9AA6A0"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:backgroundTint="#287C75"
+        android:layout_marginTop="8dp" />
+
+    <!-- Rebate Section -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginTop="24dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="REBATE"
+            android:textColor="#58665F"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvEditRebateValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0%"
+            android:textColor="#287C75"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <!-- Rebate Slider -->
+    <SeekBar
+        android:id="@+id/seekEditRebate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="5"
+        android:progress="0"
+        android:progressTint="#287C75"
+        android:thumbTint="#287C75"
+        android:progressBackgroundTint="#DCEFE9"
+        android:layout_marginTop="8dp" />
+
+    <!-- Rebate Limits -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="0%"
+            android:textColor="#788582"
+            android:textSize="12sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MAX 5%"
+            android:textColor="#788582"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+
+    <!-- Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="end"
+        android:layout_marginTop="32dp">
+
+        <Button
+            android:id="@+id/btnCancelEdit"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="CANCEL"
+            android:textColor="#287C75"
+            android:textStyle="bold"
+            android:backgroundTint="#EAF4EF" />
+
+        <Button
+            android:id="@+id/btnSaveEdit"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="SAVE CHANGES"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#174F4A"
+            android:layout_marginStart="10dp" />
+
+    </LinearLayout>
+
+</LinearLayout>

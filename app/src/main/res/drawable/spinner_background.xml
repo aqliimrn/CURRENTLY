@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="48dp"
+    android:viewportWidth="320"
+    android:viewportHeight="48">
+
+    <!-- Mint background -->
+    <path
+        android:fillColor="#DCEFE9"
+        android:pathData="M0,0 L320,0 L320,48 L0,48 Z" />
+
+    <!-- Black downward arrow -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M302,19 L310,19 L306,25 Z" />
+
+</vector>
